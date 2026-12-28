@@ -45,7 +45,7 @@ Namira Holding Company™  is the first independent and international cultural a
 
 ## How to reach us | راه‌های ارتباط
 
-- **Website**: [sampleholding.com](https://namiraholdingcompany.com)
+- **Website**: [namiraholdingcompany.com](https://namiraholdingcompany.com)
 - **Blog**: [namiraholdingcompany.hashnode.dev](https://namiraholdingcompany.hashnode.dev)
 - **Dev.to**: [dev.to/namiraholdingcompany](https://dev.to/namiraholdingcompany)
 - **Email**: [support@namiraholdingcompany.com](mailto:support@namiraholdingcompany.com)
