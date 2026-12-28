@@ -9,9 +9,9 @@ This repository is the support and collaboration hub for the Namira Holding Comp
 
 ## Who we are | درباره ما
 
-Namira Holding Company™  is the first independent and international cultural and art holding of Iranians, established with 23 years of experience across a spectrum of Art, Knowledge, Architecture, Jewellery, Fashion, Media, Technology, and Conscious activism.
+Namira Holding Company™  is the first independent and international cultural and art holding of Iranians, established with 23 years of experience across a spectrum of Art, Knowledge, Architecture, Design,  Jewellery, Fashion, Media, Technology, and Conscious activism.
 
-هلدینگ نامیرا™  اولین هلدینگ مستقل و بین‌المللی فرهنگی و هنری ایرانیان است که با ۲۳ سال تجربه در طیفی از هنر، دانش، معماری، جواهرات، مد، رسانه، فناوری و کنشگری آگاهانه بنیانگذاری شده است.
+هلدینگ نامیرا™  اولین هلدینگ مستقل و بین‌المللی فرهنگی و هنری ایرانیان است که با ۲۳ سال تجربه در طیفی از هنر، دانش، معماری، طراحی، جواهرات، مد، رسانه، فناوری و کنشگری آگاهانه بنیانگذاری شده است.
 
 ---
 
@@ -39,7 +39,8 @@ Namira Holding Company™  is the first independent and international cultural a
 6. Digital Media | رسانه‌های دیجیتال
 7. Technology & Innovation | فناوری و نوآوری
 8. Culture & Art | فرهنگ و هنر
-9. Conscious Activism | کنشگری آگاهانه
+9. Architecture & Design | معماری و دیزاین
+10. Conscious Activism | کنشگری آگاهانه
 
 ---
 
